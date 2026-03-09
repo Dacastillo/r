@@ -1,4 +1,4 @@
-read_data       marks.out
+read_data       ../data/elastic-gen.dat
 fix 3 all box/relax  aniso 0.0
 minimize ${etol} ${ftol} ${maxiter} ${maxeval}
 variable tmp equal pxx

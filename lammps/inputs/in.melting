@@ -2,7 +2,7 @@ units 		metal
 boundary	p p p
 dimension	3
 atom_style	atomic
-read_data       marks.out
+read_data       ../data/melting-gen.dat
 mass		1 12.0107
 pair_style	cedip
 pair_coeff	* * C
