@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Si usas este código en tu investigación, cita como se indica."
+authors:
+  - family-names: Castillo-Castro
+    given-names: Daniel
+    name-particles: "-"
+title: "Research code — nanomaterials and quantum computing"
+url: "https://github.com/Dacastillo/r"
+license: MIT
+repository-code: "https://github.com/Dacastillo/r"
+version: 1.0.0
+date-released: 2026-03-08
+keywords:
+  - "computational physics"
+  - "molecular dynamics"
+  - "lammps"
+  - "density functional theory"
+  - "quantum optics"
+  - "quantum information"
+  - "nanomaterials"
+  - "python"
+  - "matlab"
+  - "wolfram mathematica"
+  - "hpc"
+  - "scientific computing"
+  - "2d materials"

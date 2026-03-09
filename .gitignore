@@ -1,0 +1,56 @@
+# ─── LaTeX ───────────────────────────────────────────────────────────────────
+*.aux *.log *.out *.toc *.lof *.lot
+*.fls *.fdb_latexmk *.synctex.gz
+*.bbl *.blg *.bcf *.run.xml
+*.nav *.snm *.vrb *.dvi *.ps
+# Descomentar para no versionar PDFs compilados:
+# *.pdf
+
+# ─── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+.ipynb_checkpoints/
+*.egg-info/
+dist/ build/
+.venv/ env/
+
+# ─── LAMMPS — outputs regenerables ───────────────────────────────────────────
+# Dumps de trayectoria (pueden ser decenas de GB)
+*.dump *.dump.gz dump.*
+# Logs (regenerables desde el input)
+log.lammps log.*
+# Archivos de restart
+*.restart restart.*
+
+# ─── Ab initio / DFT ─────────────────────────────────────────────────────────
+# GPAW
+*.gpw
+# Quantum Espresso (wavefunctions, datos de cálculo)
+*.wfc* *.hub *.igk* *.save/
+crash.file
+# ORCA
+*.gbw *.prop *.densities *.uno *.unso
+# Meep/MPB outputs
+*.h5
+
+# ─── MATLAB ──────────────────────────────────────────────────────────────────
+*.asv
+*.mex*
+
+# ─── Mathematica ─────────────────────────────────────────────────────────────
+# Los .nb SÍ se versionan (son archivos fuente)
+*.mx   # solo excluir cachés compilados
+
+# ─── Datos de simulación grandes ─────────────────────────────────────────────
+# Revisar caso por caso antes de ignorar:
+# *.nc *.h5 *.hdf5     # resultados de trayectoria
+# *.npy *.npz          # arrays numpy grandes
+
+# ─── Sistema operativo y editores ────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*~ *.swp
+.vscode/ .idea/
+audit_log.txt

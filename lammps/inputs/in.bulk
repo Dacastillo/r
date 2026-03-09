@@ -2,10 +2,10 @@ units 	        metal
 boundary	p p p
 dimension	3
 atom_style	charge
-read_data       marks.out
+read_data       ../data/marks-gen.dat
 mass		1 12.0107
 pair_style rebo
-pair_coeff * * CH.airebo C
+pair_coeff * * ../potentials/CH.airebo C
 timestep        0.001
 compute         msd all msd
 thermo          100

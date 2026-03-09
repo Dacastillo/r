@@ -1,0 +1,16 @@
+# Cálculo científico general
+numpy>=1.24
+scipy>=1.11
+matplotlib>=3.7
+
+# Quantum computing
+qutip>=4.7
+
+# Estructuras atómicas y simulación
+ase>=3.22
+
+# Análisis de MD
+ovito>=3.9
+
+# Otros
+h5py>=3.9
